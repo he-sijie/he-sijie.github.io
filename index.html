@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="贺思捷个人数字门户｜思想、商业、AI与原创作品">
+  <title>贺思捷 · 个人主页</title>
+  <style>
+    * { box-sizing:border-box }
+    body { margin:0; color:#18383e; background:#faf8f0; font-family:system-ui,sans-serif }
+    main { min-height:100vh; min-height:100svh; position:relative; isolation:isolate; overflow:hidden;
+      display:grid; grid-template-rows:auto 1fr auto; padding:clamp(24px,6vh,80px) 8vw;
+      background:linear-gradient(120deg,#fffdf7 5%,#f7f4e9 53%,#dae5df) }
+    header,footer { display:flex; justify-content:space-between; align-items:center; gap:12px;
+      font-size:12px; letter-spacing:.14em }
+    header strong { font:600 19px Georgia,serif; letter-spacing:.19em }
+    a { color:inherit; text-underline-offset:6px; padding:12px 0 }
+    a:hover { color:#913c21 }
+    section { align-self:center; padding:7vh 0 }
+    h1 { font:500 clamp(64px,8.6vw,154px)/1.3 "Songti SC","Noto Serif CJK SC",STSong,serif;
+      letter-spacing:.12em; margin:0 0 24px }
+    p { font-size:clamp(15px,1.4vw,24px); letter-spacing:.1em; margin:0 }
+    .sun { position:absolute; z-index:-1; width:34vw; aspect-ratio:1; border-radius:50%;
+      right:10vw; top:50%; transform:translateY(-50%);
+      background:linear-gradient(170deg,#c34629,#f09256 38%,#ffdc99 59%,#fff9db 70%);
+      box-shadow:0 0 6vw #ffcc8259 }
+    .water { position:absolute; z-index:-1; inset:55% 0 0;
+      background:repeating-linear-gradient(178deg,#fff9e744 0 1px,transparent 2px 6px),
+      radial-gradient(ellipse 13% 96% at 73% 0,#ffdf9c 0%,transparent 85%),
+      linear-gradient(#ece9d9,#a7c8c5 48%,#669da2);
+      mask-image:linear-gradient(90deg,transparent 22%,black 72%) }
+    footer { color:#294d52 }
+    @media(max-width:760px) {
+      main { padding:24px 7vw }
+      section { align-self:start; padding:10svh 0 36svh }
+      h1 { font-size:clamp(52px,14vw,82px); margin-bottom:14px }
+      p { font-size:clamp(13px,3.7vw,18px) }
+      .sun { width:min(56vw,36svh); top:66%; right:12% }
+      .water { top:69%; mask-image:linear-gradient(110deg,#0005,#000); background-position:center }
+      footer { font-size:10px; letter-spacing:.08em; color:#123539 }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header><strong lang="en">HE SIJIE</strong><a href="https://github.com/he-sijie" lang="en">GitHub ↗</a></header>
+    <div class="sun" aria-hidden="true"></div>
+    <div class="water" aria-hidden="true"></div>
+    <section>
+      <h1>贺思捷</h1>
+      <p>思想 · 商业 · AI 与原创作品</p>
+    </section>
+    <footer><span>© 2027 贺思捷</span><span>个人数字门户</span></footer>
+  </main>
+</body>
+</html>
